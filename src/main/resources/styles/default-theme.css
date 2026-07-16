@@ -1,0 +1,75 @@
+/* default-theme.css */
+.root {
+    -fx-background-color: #1a1f3c;
+    -fx-font-family: "Arial";
+}
+
+.welcome-background {
+    -fx-background-color: linear-gradient(to bottom right, #1a1f3c, #2d325a);
+}
+
+.game-table {
+    -fx-background-color: linear-gradient(to bottom right, #0d4b26, #1a753d);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #ffd700;
+    -fx-border-width: 2;
+}
+
+.player-area {
+    -fx-background-color: linear-gradient(to bottom right, #143a2c, #1d5440);
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #ffd700;
+    -fx-border-width: 1;
+}
+
+.dealer-area {
+    -fx-background-color: #1a1f3c;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #ffd700;
+    -fx-border-width: 1;
+}
+
+.gold-button {
+    -fx-background-color: linear-gradient(to bottom right, #ffd700, #ffa500);
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: #daa520;
+    -fx-border-width: 1;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+}
+
+.gold-button:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(255,215,0,0.6), 10, 0, 0, 0);
+}
+
+.menu-bar {
+    -fx-background-color: #1a1f3c;
+    -fx-border-color: #ffd700;
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu-item {
+    -fx-background-color: #1a1f3c;
+    -fx-text-fill: #ffd700;
+}
+
+.menu-item:hover {
+    -fx-background-color: #2d325a;
+}
+
+.text-gold {
+    -fx-fill: #ffd700;
+    -fx-text-fill: #ffd700;
+}
+
+.betting-input {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: white;
+    -fx-border-color: #ffd700;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}

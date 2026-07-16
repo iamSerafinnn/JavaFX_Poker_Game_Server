@@ -1,0 +1,8 @@
+target/
+.idea/
+.settings/
+.classpath
+.project
+.qodo/
+.DS_Store
+*.class

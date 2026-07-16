@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="GameView"
+            fx:id="gamePane"
+            prefHeight="400.0" prefWidth="600.0"
+            style="-fx-background-color: darkgreen;">
+
+    <center>
+        <VBox spacing="20" alignment="CENTER">
+            <!-- DealButton -->
+            <Button fx:id="dealButton" text="Deal"
+                    style="-fx-font-family: 'Times New Roman';
+                  -fx-font-size: 30px; -fx-font-style: italic; -fx-background-color: gold;
+                  -fx-text-fill: black; -fx-pref-width: 100px; -fx-pref-height: 50px;
+                  -fx-min-width: 100px; -fx-min-height: 50px; -fx-max-width: 100px;
+                  -fx-max-height: 50px;"/>
+
+            <!-- MenuButton -->
+            <Button fx:id="menuButton" text="Menu"
+                    style="-fx-font-family: 'Times New Roman';
+                  -fx-font-size: 27px; -fx-font-style: italic; -fx-background-color: gold;
+                  -fx-text-fill: black; -fx-pref-width: 100px; -fx-pref-height: 50px;
+                  -fx-min-width: 100px; -fx-min-height: 50px; -fx-max-width: 100px;
+                  -fx-max-height: 50px;"/>
+        </VBox>
+    </center>
+
+    <left>
+        <!-- Player 1 Wager Inputs -->
+        <VBox fx:id="player1Box" spacing="20" alignment="CENTER"
+              style="-fx-background-color: darkblue; -fx-padding: 20; -fx-border-color: white; -fx-border-width: 2px;">
+
+            <!-- Player 1 Betting Label -->
+            <Label fx:id="player1Label" text="  Player 1 Bets"
+                   style="-fx-font-family: 'Arial Black';
+                 -fx-font-size: 30px; -fx-text-fill: gold;
+                 -fx-pref-width: 280px; -fx-min-width: 280px; -fx-max-width: 280px;
+                 -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+
+            <!-- Player 1 Ante Input -->
+            <HBox spacing="-5" alignment="CENTER_LEFT">
+                <!-- Ante Label -->
+                <Label fx:id="player1LabelAnte" text=" Ante: $"
+                       style="-fx-font-family: 'Arial Black';
+                     -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                     -fx-pref-width: 90px; -fx-min-width: 90px; -fx-max-width: 90px;
+                     -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+                <!-- Ante Text Field -->
+                <TextField fx:id="player1Ante"
+                           style="-fx-font-family: 'Arial Black';
+                         -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                         -fx-pref-width: 166px; -fx-min-width: 166px; -fx-max-width: 166px;
+                         -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+            </HBox>
+
+            <!-- Player 1 Pair Plus Input -->
+            <HBox spacing="-5" alignment="CENTER_LEFT">
+                <!-- Pair Plus Label -->
+                <Label fx:id="player1LabelPairPlus" text=" Pair Plus: $"
+                       style="-fx-font-family: 'Arial Black';
+                     -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                     -fx-pref-width: 135px; -fx-min-width: 135px; -fx-max-width: 135px;
+                     -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+                <!-- Pair Plus Text Field -->
+                <TextField fx:id="player1PairPlus"
+                           style="-fx-font-family: 'Arial Black';
+                         -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                         -fx-pref-width: 120px; -fx-min-width: 120px; -fx-max-width: 120px;
+                         -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+            </HBox>
+        </VBox>
+    </left>
+
+
+
+
+    <right>
+        <!-- Player 2 Wager Inputs -->
+        <VBox layoutX="580" layoutY="200" spacing="20" alignment="CENTER"
+              style="-fx-background-color: darkred; -fx-padding: 20; -fx-border-color: white; -fx-border-width: 2px;">
+            <!-- Player 2 Betting Label -->
+            <Label fx:id="player2Label" text="  Player 2 Bets"
+                   style="-fx-font-family: 'Arial Black';
+                 -fx-font-size: 30px; -fx-text-fill: gold;
+                 -fx-pref-width: 280px; -fx-min-width: 280px; -fx-max-width: 280px;
+                 -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+
+            <!-- Player 2 Ante Input -->
+            <HBox spacing="-5" alignment="CENTER_LEFT">
+                <Label fx:id="player2LabelAnte" text=" Ante: $"
+                       style="-fx-font-family: 'Arial Black';
+                     -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                     -fx-pref-width: 90px; -fx-min-width: 90px; -fx-max-width: 90px;
+                     -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+                <!-- Ante Text Field -->
+                <TextField fx:id="player2Ante"
+                           style="-fx-font-family: 'Arial Black';
+                         -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                         -fx-pref-width: 166px; -fx-min-width: 166px; -fx-max-width: 166px;
+                         -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+            </HBox>
+
+            <!-- Player 2 Pair Plus Input -->
+            <HBox spacing="-5" alignment="CENTER_LEFT">
+                <!-- Pair Plus Label -->
+                <Label fx:id="player2LabelPairPlus" text=" Pair Plus: $"
+                       style="-fx-font-family: 'Arial Black';
+                     -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                     -fx-pref-width: 135px; -fx-min-width: 135px; -fx-max-width: 135px;
+                     -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+                <!-- Pair Plus Text Field -->
+                <TextField fx:id="player2PairPlus"
+                           style="-fx-font-family: 'Arial Black';
+                         -fx-font-size: 20px; -fx-background-color: lightgreen; -fx-text-fill: black;
+                         -fx-pref-width: 120px; -fx-min-width: 120px; -fx-max-width: 120px;
+                         -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+            </HBox>
+        </VBox>
+    </right>
+</BorderPane>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ExitView"
+            prefHeight="400.0" prefWidth="600.0"
+            style="-fx-background-color: darkgreen;">
+
+    <top>
+        <VBox spacing="10" alignment="CENTER" style="-fx-border-width: 2;">
+
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" alignment="CENTER">
+            <Label text="Exit Game?"
+                   style="-fx-font-family: 'Arial Black';
+                   -fx-font-size: 35px; -fx-text-fill: gold;
+                   -fx-underline: true;" />
+            <Label text="Are you sure you want to quit?"
+                   style="-fx-font-family: 'Arial Black';
+                   -fx-font-size: 25px; -fx-text-fill: gold;
+                   -fx-underline: true;" />
+            <Button fx:id="exitButton" text="Quit"
+                    style="-fx-font-family: 'Times New Roman';
+                            -fx-font-size: 23px; -fx-font-style: italic;
+                            -fx-background-color: gold; -fx-text-fill: black;
+                            -fx-pref-width: 150px; -fx-min-width: 150px; -fx-max-width: 150px;
+                            -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+            <Button fx:id="returnButton" text="Return To Game"
+                    style="-fx-font-family: 'Times New Roman';
+                            -fx-font-size: 25px; -fx-font-style: italic;
+                            -fx-background-color: gold; -fx-text-fill: black;
+                            -fx-pref-width: 200px; -fx-min-width: 200px; -fx-max-width: 200px;
+                            -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+        </VBox>
+    </center>
+
+    <left>
+        <VBox spacing="20" alignment="CENTER" style="-fx-border-width: 2;">
+
+        </VBox>
+    </left>
+
+    <right>
+        <VBox spacing="20" alignment="CENTER" style="-fx-border-width: 2;">
+
+        </VBox>
+    </right>
+
+</BorderPane>

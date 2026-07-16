@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="WelcomeView"
+            fx:id="welcomePane"
+            prefHeight="400.0" prefWidth="600.0"
+            style="-fx-background-color: gray;">
+
+
+    <children>
+        <!-- VBox to Center Title and Buttons Horizontally -->
+        <VBox layoutX="160" layoutY="20" spacing="20" alignment="CENTER"
+              AnchorPane.topAnchor="50">
+            <Label fx:id="title1" text="Welcome To"
+                   style="-fx-font-size: 70px; -fx-font-weight: bold;
+                  -fx-font-family: 'Times New Roman'; -fx-font-style: italic;
+                  -fx-text-fill: darkred; -fx-underline: true;"/>
+
+
+            <Label fx:id="title2" text="3 Card Poker"
+                   style="-fx-font-size: 80px; -fx-text-fill: black;
+                  -fx-font-weight: bold; -fx-font-family: 'Arial', sans-serif;"/>
+        </VBox>
+
+        <VBox layoutX="300" layoutY="300" spacing="20" alignment="CENTER">
+            <!-- Start Button -->
+            <Button fx:id="startButton" text="Start Game"
+                    style="-fx-font-family: 'Times New Roman';
+                   -fx-font-size: 30px; -fx-font-style: italic; -fx-background-color: darkgreen;
+                   -fx-text-fill: white; -fx-pref-width: 200px; -fx-pref-height: 50px;"/>
+
+        <!-- Menu Button -->
+            <Button fx:id="menuButton" text="Menu"
+                    style="-fx-font-family: 'Times New Roman';
+                   -fx-font-size: 30px; -fx-font-style: italic; -fx-background-color: gold;
+                   -fx-text-fill: white; -fx-pref-width: 200px; -fx-pref-height: 50px;"/>
+
+        <!-- Exit Button -->
+            <Button fx:id="exitButton" text="Exit"
+                    style="-fx-font-family: 'Times New Roman';
+                   -fx-font-size: 30px; -fx-font-style: italic; -fx-background-color: red;
+                   -fx-text-fill: white; -fx-pref-width: 200px; -fx-pref-height: 50px;" />
+        </VBox>
+    </children>
+
+
+</AnchorPane>

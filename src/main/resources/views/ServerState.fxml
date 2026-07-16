@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="StateGui"
+            prefHeight="400.0" prefWidth="600.0">
+
+    <center>
+        <VBox layoutX="300" layoutY="300" spacing="30" alignment="CENTER"
+              style="-fx-background-color: lightblue; -fx-padding: 20;
+              -fx-border-color: black; -fx-border-width: 2;">
+
+            <HBox layoutX="300" layoutY="300" spacing="30" alignment="CENTER"
+                  style="-fx-background-color: lightblue; -fx-padding: 20;
+              -fx-border-color: black; -fx-border-width: 2;">
+                <TextArea fx:id="connectedClients" prefWidth="150"
+                          style="-fx-font-family: 'Times New Roman';
+                      -fx-font-size: 20px; -fx-background-color: white; -fx-text-fill: black;
+                      -fx-pref-width: 200px; -fx-min-width: 200px; -fx-max-width: 200px;
+                      -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+                <TextArea fx:id="clientResults" prefWidth="150"
+                          style="-fx-font-family: 'Times New Roman';
+                      -fx-font-size: 20px; -fx-background-color: white; -fx-text-fill: black;
+                      -fx-pref-width: 200px; -fx-min-width: 200px; -fx-max-width: 200px;
+                      -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+            </HBox>
+
+            <Button fx:id="stopServer" text="Stop"
+                    style="-fx-font-family: 'Times New Roman'; -fx-font-size: 30px;
+                        -fx-font-style: italic; -fx-background-color: darkgreen;
+                       -fx-text-fill: white; -fx-pref-width: 200px; -fx-pref-height: 50px;"/>
+        </VBox>
+
+    </center>
+</BorderPane>

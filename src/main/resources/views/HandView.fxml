@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="HandView"
+            prefHeight="400.0" prefWidth="600.0"
+            style="-fx-background-color: darkgreen;">
+
+    <top>
+        <VBox spacing="10" alignment="CENTER" style="-fx-border-width: 2;">
+            <!-- Dealer's Card Title Label -->
+            <Label text="Dealer's Cards"
+                   style="-fx-font-family: 'Arial Black';
+                   -fx-font-size: 35px; -fx-text-fill: gold;
+                   -fx-underline: true;" />
+            <!-- Dealer's Cards -->
+            <HBox fx:id="dealerBox" spacing="10" alignment="CENTER"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" alignment="CENTER">
+            <!-- Compare Button -->
+            <Button fx:id="compareButton" text="Compare"
+                    style="-fx-font-family: 'Times New Roman';
+                    -fx-font-size: 23px; -fx-font-style: italic;
+                    -fx-background-color: gold; -fx-text-fill: black;
+                    -fx-pref-width: 150px; -fx-min-width: 150px; -fx-max-width: 150px;
+                    -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+            <!-- Menu Button -->
+            <Button fx:id="menuButton" text="Menu"
+                    style="-fx-font-family: 'Times New Roman';
+                    -fx-font-size: 23px; -fx-font-style: italic;
+                    -fx-background-color: gold; -fx-text-fill: black;
+                    -fx-pref-width: 150px; -fx-min-width: 150px; -fx-max-width: 150px;
+                    -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+        </VBox>
+    </center>
+
+    <left>
+        <VBox spacing="20" alignment="CENTER" style="-fx-border-width: 2;">
+            <!-- Player 1 Cards Label -->
+            <Label text="  Player 1 Cards"
+                   style="-fx-font-family: 'Arial Black';
+                 -fx-font-size: 30px; -fx-text-fill: gold;
+                 -fx-pref-width: 280px; -fx-min-width: 280px; -fx-max-width: 280px;
+                 -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+
+            <!-- Player 1 Cards -->
+            <HBox fx:id="player1Box" spacing="10" alignment="CENTER"
+                  style="-fx-background-color: lightblue;
+                  -fx-padding: 10; -fx-border-color: black;
+                  -fx-border-width: 2;" />
+
+            <!-- Player 1 Details -->
+            <Label fx:id="player1Details"
+                   style="-fx-font-family: 'Times New Roman';
+                   -fx-font-size: 20px; -fx-text-fill: black;
+                   -fx-background-color: gray; -fx-border-color: black;
+                   -fx-pref-width: 270px; -fx-min-width: 270px; -fx-max-width: 270px;
+                   -fx-pref-height: 150px; -fx-min-height: 150px; -fx-max-height: 150px;"/>
+        </VBox>
+    </left>
+
+    <right>
+        <VBox spacing="20" alignment="CENTER" style="-fx-border-width: 2;">
+            <!-- Player 2 Cards Label -->
+            <Label text="  Player 2 Cards"
+                   style="-fx-font-family: 'Arial Black';
+                 -fx-font-size: 30px; -fx-text-fill: gold;
+                 -fx-pref-width: 280px; -fx-min-width: 280px; -fx-max-width: 280px;
+                 -fx-pref-height: 50px; -fx-min-height: 50px; -fx-max-height: 50px;"/>
+
+            <!-- Player 2 Cards -->
+            <HBox fx:id="player2Box" spacing="10" alignment="CENTER"
+                  style="-fx-background-color: pink;
+                  -fx-padding: 10;
+                  -fx-border-color: black;
+                  -fx-border-width: 2;" />
+
+            <!-- Player 1 Details -->
+            <Label fx:id="player2Details"
+                   style="-fx-font-family: 'Times New Roman';
+                   -fx-font-size: 20px; -fx-text-fill: black;
+                   -fx-background-color: gray; -fx-border-color: black;
+                   -fx-pref-width: 270px; -fx-min-width: 270px; -fx-max-width: 270px;
+                   -fx-pref-height: 150px; -fx-min-height: 150px; -fx-max-height: 150px;"/>
+        </VBox>
+    </right>
+
+</BorderPane>
